@@ -108,7 +108,7 @@ export default function ContactPage() {
             rows: 5,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157785.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157785.jpg?_wi=5"
           imageAlt="restaurant table setup elegant place settings"
           mediaAnimation="slide-up"
           mediaPosition="right"
@@ -119,7 +119,7 @@ export default function ContactPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/travelling-iran_8327-274.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/travelling-iran_8327-274.jpg?_wi=5"
           imageAlt="Middle Eastern restaurant exterior entrance facade"
           columns={footerColumns}
           logoText="Chickana"
