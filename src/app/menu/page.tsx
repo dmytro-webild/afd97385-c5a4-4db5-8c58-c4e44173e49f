@@ -98,56 +98,56 @@ export default function MenuPage() {
               id: "grilled-chicken-half",
               name: "Half Grilled Chicken",
               price: "AED 25",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-festive-christmas-meal-assortment_23-2148746116.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-festive-christmas-meal-assortment_23-2148746116.jpg?_wi=2",
               imageAlt: "Succulent grilled chicken with herbs and spices",
             },
             {
               id: "grilled-chicken-full",
               name: "Full Grilled Chicken",
               price: "AED 45",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-festive-christmas-meal-assortment_23-2148746116.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-festive-christmas-meal-assortment_23-2148746116.jpg?_wi=3",
               imageAlt: "Whole grilled chicken perfectly seasoned",
             },
             {
               id: "chicken-shawarma",
               name: "Chicken Shawarma",
               price: "AED 20",
-              imageSrc: "http://img.b2bpic.net/free-photo/shawarma-wraps-served-with-sauce-french-fries_141793-369.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/shawarma-wraps-served-with-sauce-french-fries_141793-369.jpg?_wi=2",
               imageAlt: "Tender shawarma meat in fresh pita bread",
             },
             {
               id: "beef-shawarma",
               name: "Beef Shawarma",
               price: "AED 25",
-              imageSrc: "http://img.b2bpic.net/free-photo/shawarma-wraps-served-with-sauce-french-fries_141793-369.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/shawarma-wraps-served-with-sauce-french-fries_141793-369.jpg?_wi=3",
               imageAlt: "Premium beef shawarma wrap",
             },
             {
               id: "mixed-grill-xl",
               name: "Mixed Grill XL",
               price: "AED 85",
-              imageSrc: "http://img.b2bpic.net/free-photo/lule-chicken-kebab-with-vegetables-table_140725-6705.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/lule-chicken-kebab-with-vegetables-table_140725-6705.jpg?_wi=2",
               imageAlt: "Premium mixed grill with variety of meats",
             },
             {
               id: "kebab-mix",
               name: "Kebab Mix Special",
               price: "AED 55",
-              imageSrc: "http://img.b2bpic.net/free-photo/lule-chicken-kebab-with-vegetables-table_140725-6705.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/lule-chicken-kebab-with-vegetables-table_140725-6705.jpg?_wi=3",
               imageAlt: "Grilled kebab skewers variety",
             },
             {
               id: "arabic-mezze-deluxe",
               name: "Arabic Mezze Deluxe",
               price: "AED 60",
-              imageSrc: "http://img.b2bpic.net/free-photo/people-table-enjoying-feast-first-day-passover-seder_23-2150247761.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/people-table-enjoying-feast-first-day-passover-seder_23-2150247761.jpg?_wi=2",
               imageAlt: "Premium Arabic appetizers collection",
             },
             {
               id: "grilled-veggies",
               name: "Grilled Vegetables Platter",
               price: "AED 18",
-              imageSrc: "http://img.b2bpic.net/free-photo/lule-chicken-kebab-with-vegetables-table_140725-6705.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/lule-chicken-kebab-with-vegetables-table_140725-6705.jpg?_wi=4",
               imageAlt: "Fresh grilled vegetables",
             },
           ]}
@@ -179,7 +179,7 @@ export default function MenuPage() {
             },
           ]}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157785.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157785.jpg?_wi=2"
           imageAlt="restaurant table setup elegant place settings"
           mediaAnimation="slide-up"
           mediaPosition="right"
@@ -190,7 +190,7 @@ export default function MenuPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/travelling-iran_8327-274.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/travelling-iran_8327-274.jpg?_wi=2"
           imageAlt="Middle Eastern restaurant exterior entrance facade"
           columns={footerColumns}
           logoText="Chickana"
