@@ -114,7 +114,7 @@ export default function AboutPage() {
               icon: Heart,
             },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/arab-restaurant_23-2147794221.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/arab-restaurant_23-2147794221.jpg?_wi=2"
           imageAlt="Chickana Restaurant interior and team"
           mediaAnimation="slide-up"
           imagePosition="left"
@@ -160,7 +160,7 @@ export default function AboutPage() {
               icon: Heart,
             },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157785.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157785.jpg?_wi=3"
           imageAlt="restaurant table setup elegant place settings"
           mediaAnimation="slide-up"
           imagePosition="right"
@@ -202,7 +202,7 @@ export default function AboutPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/travelling-iran_8327-274.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/travelling-iran_8327-274.jpg?_wi=3"
           imageAlt="Middle Eastern restaurant exterior entrance facade"
           columns={footerColumns}
           logoText="Chickana"

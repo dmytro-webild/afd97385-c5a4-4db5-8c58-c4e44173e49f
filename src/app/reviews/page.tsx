@@ -121,7 +121,7 @@ export default function ReviewsPage() {
             rows: 5,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157785.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/top-view-dining-tables-without-food_23-2150157785.jpg?_wi=4"
           imageAlt="Chickana Restaurant dining experience"
           mediaAnimation="slide-up"
           mediaPosition="right"
@@ -132,7 +132,7 @@ export default function ReviewsPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/travelling-iran_8327-274.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/travelling-iran_8327-274.jpg?_wi=4"
           imageAlt="Chickana Restaurant ambiance"
           logoText="Chickana"
           copyrightText="© 2025 Chickana Restaurant. All rights reserved."
